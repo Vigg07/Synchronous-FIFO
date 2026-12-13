@@ -161,7 +161,6 @@ Synchronous-FIFO/
 ├── tb/
 │   ├── fifo_mem_tb.sv
 │   └── sync_fifo_tb.sv
-├── docs/
 ├── .gitignore
 └── README.md
 
