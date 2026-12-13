@@ -1,4 +1,4 @@
-# Synchronous FIFO Design and Verification
+# Synchronous FIFO Design
 
 ## Overview
 
@@ -146,38 +146,7 @@ The integrated testbench uses directed stimulus, clock-edge
 synchronization, case inequality comparisons and `$fatal`
 statements to detect functional failures.
 
-### Test Results
 
-| Test Scenario | Result |
-|---|---|
-| Initial reset | PASS |
-| Sequential write and read | PASS |
-| FIFO data ordering | PASS |
-| Full condition | PASS |
-| Empty condition | PASS |
-| Overflow prevention | PASS |
-| Underflow prevention | PASS |
-| Pointer wraparound | PASS |
-| Simultaneous read and write | PASS |
-| Simultaneous read/write at empty | PASS |
-| Simultaneous read/write at full | PASS |
-| Reset during operation | PASS |
-| Post-reset functionality | PASS |
-
-All directed integrated testbench checks passed for the
-8-bit, 16-entry configuration.
-
-## Simulation Results
-
-The behavioural simulation was performed using Vivado XSim.
-
-Final simulation output:
-
-```text
-========================================
-ALL SYNCHRONOUS FIFO TESTS PASSED
-========================================
-```
 
 ## Repository Structure
 
@@ -195,39 +164,9 @@ Synchronous-FIFO/
 ├── docs/
 ├── .gitignore
 └── README.md
-```
 
-## Running the Simulation
-
-1. Create an RTL project in Vivado.
-2. Add all files from the rtl directory as design sources.
-3. Add the testbench files as simulation sources.
-4. Set sync_fifo_tb as the simulation top.
-5. Run behavioural simulation.
-6. Select Run All and verify the console output.
-
-The data width and FIFO depth are configured through
-parameters supplied during module instantiation.
 
 ## Tools Used
 
 - SystemVerilog
 - Xilinx Vivado 2025.2
-- Vivado XSim
-- Ubuntu Linux
-- Git
-
-## Current Status
-
-- RTL implementation: Completed
-- Directed functional verification: Completed
-- Behavioural simulation: Passed
-- Synthesis: Not yet performed
-- FPGA hardware validation: Not yet performed
-
-## Design Limitations
-
-- A common clock is required for read and write operations.
-- No data bypass or pass-through functionality is implemented.
-- FIFO depth must be at least two entries.
-- Verification is based on directed functional tests.
