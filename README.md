@@ -161,8 +161,14 @@ Synchronous-FIFO/
 ├── tb/
 │   ├── fifo_mem_tb.sv
 │   └── sync_fifo_tb.sv
-├── .gitignore
+├── LICENSE
 └── README.md
+```
+
+## Tools Used
+
+- SystemVerilog
+- Xilinx Vivado 2025.2
 
 
 ## Tools Used
